@@ -1,0 +1,151 @@
+[gd_scene load_steps=7 format=3 uid="uid://d1qsfbc6mckta"]
+
+[ext_resource type="Texture2D" uid="uid://bdbvkes4ktqee" path="res://Assets/Art/Final/Backgrounds/Temple-of-anubis-ext-color.png" id="1_inh3s"]
+[ext_resource type="Script" uid="uid://dpiudn3hlxh7b" path="res://Script/_main_menu/options_menu.gd" id="1_m6e8v"]
+[ext_resource type="Theme" uid="uid://bl3ccdycaxomw" path="res://Themes/main_theme.tres" id="2_inh3s"]
+[ext_resource type="Theme" uid="uid://dxjboy317xtn3" path="res://Themes/menu_banner.tres" id="2_m6e8v"]
+[ext_resource type="AudioStream" uid="uid://bq078inpet1xd" path="res://Assets/Sound/SFX/747323__eggshellprodutions__paper-sounds (1).mp3" id="2_tqe32"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tqe32"]
+bg_color = Color(0, 0, 0, 0.63529414)
+
+[node name="OptionsMenu" type="Node2D"]
+script = ExtResource("1_m6e8v")
+button_click_sfx = ExtResource("2_tqe32")
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("1_inh3s")
+
+[node name="DimmerPanel" type="Panel" parent="Background"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_tqe32")
+
+[node name="TitleBanner" type="Panel" parent="Background"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -500.0
+offset_top = 200.0
+offset_right = 500.0
+offset_bottom = 400.0
+grow_horizontal = 2
+theme = ExtResource("2_m6e8v")
+
+[node name="OptionsLabel" type="Label" parent="Background/TitleBanner"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -184.0
+offset_top = -34.0
+offset_right = 184.0
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_m6e8v")
+text = "oPTIONS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="Background"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -580.0
+offset_top = -90.0
+offset_right = 620.0
+offset_bottom = 310.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="Background/MarginContainer"]
+layout_mode = 2
+theme_override_constants/h_separation = 80
+columns = 2
+
+[node name="MusicLabel" type="Label" parent="Background/MarginContainer/GridContainer"]
+layout_mode = 2
+theme = ExtResource("2_m6e8v")
+theme_override_font_sizes/font_size = 80
+text = "MUSIC"
+
+[node name="MusicSlider" type="HSlider" parent="Background/MarginContainer/GridContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(800, 50)
+layout_mode = 2
+size_flags_vertical = 6
+theme = ExtResource("2_m6e8v")
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="SFXLabel" type="Label" parent="Background/MarginContainer/GridContainer"]
+layout_mode = 2
+theme = ExtResource("2_m6e8v")
+theme_override_font_sizes/font_size = 80
+text = "SFX"
+
+[node name="SFXSlider" type="HSlider" parent="Background/MarginContainer/GridContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(800, 50)
+layout_mode = 2
+size_flags_vertical = 6
+theme = ExtResource("2_m6e8v")
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 700.0
+offset_top = 880.0
+offset_right = 1241.0
+offset_bottom = 984.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 200
+
+[node name="btn_click_player" type="AudioStreamPlayer" parent="HBoxContainer"]
+unique_name_in_owner = true
+stream = ExtResource("2_tqe32")
+
+[node name="SaveButton" type="Button" parent="HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_inh3s")
+text = "Save"
+
+[node name="BackButton" type="Button" parent="HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_inh3s")
+text = "BACK"
+
+[connection signal="value_changed" from="Background/MarginContainer/GridContainer/MusicSlider" to="." method="_on_music_slider_value_changed"]
+[connection signal="value_changed" from="Background/MarginContainer/GridContainer/SFXSlider" to="." method="_on_sfx_slider_value_changed"]
+[connection signal="pressed" from="HBoxContainer/SaveButton" to="." method="_on_save_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/BackButton" to="." method="_on_back_button_pressed"]

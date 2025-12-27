@@ -1,0 +1,14 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://wfqhqiebjw6m"]
+
+[ext_resource type="Texture2D" uid="uid://l8vimfon0vgs" path="res://Assets/Art/Final/UI/scroll-152864_640.png" id="1_1jseb"]
+
+[resource]
+content_margin_left = 130.0
+content_margin_top = 75.0
+content_margin_right = 130.0
+content_margin_bottom = 75.0
+texture = ExtResource("1_1jseb")
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0

@@ -1,0 +1,1011 @@
+[gd_scene load_steps=20 format=3 uid="uid://bk014a8f5wejo"]
+
+[ext_resource type="Script" uid="uid://df5rvvevviqnl" path="res://Script/_game_play/intro_1.gd" id="1_lc6xa"]
+[ext_resource type="Texture2D" uid="uid://bvuliuub8tl40" path="res://Assets/Art/Final/Backgrounds/ruined-village-bg.png" id="4_lc6xa"]
+[ext_resource type="Texture2D" uid="uid://bwpxtr5la5twt" path="res://Assets/Art/Final/Clouds/cloud01.png" id="5_pwolj"]
+[ext_resource type="Texture2D" uid="uid://djkm77xbwrpjv" path="res://Assets/Art/Final/Clouds/cloud02.png" id="6_dspps"]
+[ext_resource type="Texture2D" uid="uid://4co05g80asc3" path="res://Assets/Art/Final/Foregrounds/Character/Khepri/hand-khepri.png" id="7_045nm"]
+[ext_resource type="Texture2D" uid="uid://df0qpy6n0k82g" path="res://Assets/Art/Final/Clouds/cloud03.png" id="7_l68yu"]
+[ext_resource type="Texture2D" uid="uid://dp41xgwj8dqfq" path="res://Assets/Art/Final/Foregrounds/Character/Femi/hand-femi.png" id="8_ri17a"]
+
+[sub_resource type="Animation" id="Animation_ri17a"]
+length = 0.001
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cloud01:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(600, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Cloud01:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Cloud02:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Cloud02:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Cloud03:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1579, 192)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Cloud03:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 0.75)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Cloud03:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Cloud04:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-400, 700)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Cloud04:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.8, 0.4)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Cloud05:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2357, 333)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Cloud05:scale")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Cloud06:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1397, 38)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Cloud06:scale")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Cloud07:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1759, 284)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Cloud07:scale")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 0.5)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Cloud01:rotation")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Cloud02:rotation")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Cloud04:rotation")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Cloud07:rotation")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_lc6xa"]
+resource_name = "intro_clouds"
+length = 180.0
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cloud01:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 179.98),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(600, 0), Vector2(1756, 228)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Cloud01:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(3, 3)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Cloud02:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(2149, -163)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Cloud02:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(2, 1.5)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Cloud03:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 90.98262, 180),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-274, 199), Vector2(-336.5818, 266.3025), Vector2(469.0001, -131.99994)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Cloud03:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 90.98262, 180),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 0.75), Vector2(1, 1.129), Vector2(0.75, 1.5)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Cloud03:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 90.98262, 180),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.07808866, -0.5567618]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Cloud04:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-400, 700), Vector2(2009.9998, 130.00006)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Cloud04:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.8, 0.4), Vector2(0.4, 0.2)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Cloud05:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-2357, 333), Vector2(1230, -172)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Cloud05:scale")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.5, 1.25)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Cloud06:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-1397, 38), Vector2(1110, 526)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Cloud06:scale")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(2, 0.75)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Cloud07:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 90.47004, 180),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-1759, 284), Vector2(-179, -68), Vector2(366, 520)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Cloud07:scale")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 90.47004, 180),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 0.5), Vector2(0.8, 1.003), Vector2(1.5, 1.5)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Cloud01:rotation")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -0.6337839]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Cloud02:rotation")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.56156594]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Cloud04:rotation")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0, 180),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -0.4572958]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Cloud07:rotation")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0, 90.47004),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -0.23648559]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_045nm"]
+_data = {
+&"RESET": SubResource("Animation_ri17a"),
+&"intro_clouds": SubResource("Animation_lc6xa")
+}
+
+[sub_resource type="Animation" id="Animation_lyl1c"]
+length = 0.001
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_045nm"]
+resource_name = "zoom_to_hand"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-245, -2005)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(3, 3)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pwolj"]
+_data = {
+&"RESET": SubResource("Animation_lyl1c"),
+&"zoom_to_hand": SubResource("Animation_045nm")
+}
+
+[sub_resource type="Animation" id="Animation_dspps"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(345, 531.3334)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_pwolj"]
+resource_name = "femi_hand_in"
+length = 3.0
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(985, -516), Vector2(303, -213)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_l68yu"]
+_data = {
+&"RESET": SubResource("Animation_dspps"),
+&"femi_hand_in": SubResource("Animation_pwolj")
+}
+
+[sub_resource type="Animation" id="Animation_l68yu"]
+resource_name = "khepri_hand_in"
+length = 3.0
+step = 0.016666668
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2, 1),
+"points": PackedFloat32Array(-461, 0, 0, 0.5, 76.833336, 0, 0, 0, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 1),
+"points": PackedFloat32Array(340, 0, 0, 0.5, -56.666668, 0, 0, 0, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:modulate:r")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(1, 0),
+"points": PackedFloat32Array(1, 0, 0, 0, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(1.0029906, 2.5)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:modulate:g")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(1, 0),
+"points": PackedFloat32Array(1, 0, 0, 0, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(1.0029906, 2.5)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".:modulate:b")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(1, 0),
+"points": PackedFloat32Array(1, 0, 0, 0, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(1.0029906, 2.5)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".:modulate:a")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(1, 0),
+"points": PackedFloat32Array(0, 0, 0, 0, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(1.0029906, 2.5)
+}
+
+[sub_resource type="Animation" id="Animation_r4gf8"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-668, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(455, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:modulate:r")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:modulate:g")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".:modulate:b")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".:modulate:a")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3bhy8"]
+_data = {
+&"RESET": SubResource("Animation_r4gf8"),
+&"khepri_hand_in": SubResource("Animation_l68yu")
+}
+
+[node name="Intro1" type="Node2D"]
+script = ExtResource("1_lc6xa")
+
+[node name="BackgroundLayer" type="CanvasLayer" parent="."]
+layer = 0
+
+[node name="Per_Wadjet" type="TextureRect" parent="BackgroundLayer"]
+unique_name_in_owner = true
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("4_lc6xa")
+expand_mode = 2
+
+[node name="Clouds" type="Node" parent="BackgroundLayer/Per_Wadjet"]
+
+[node name="Cloud01" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Clouds"]
+modulate = Color(0.9764706, 0.88235295, 0.76862746, 0.80784315)
+self_modulate = Color(1, 1, 1, 0.2784314)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 600.0
+offset_right = 2099.5825
+offset_bottom = 1000.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_pwolj")
+
+[node name="Cloud02" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Clouds"]
+modulate = Color(0.9882353, 0.93333334, 0.87058824, 0.7254902)
+self_modulate = Color(1, 1, 1, 0.5294118)
+offset_right = 1000.0009
+offset_bottom = 667.0
+texture = ExtResource("6_dspps")
+
+[node name="Cloud03" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Clouds"]
+modulate = Color(0.9647059, 0.83137256, 0.6627451, 0.6627451)
+self_modulate = Color(1, 1, 1, 0.61960787)
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -1579.0
+offset_top = -348.0
+offset_right = 671.0
+offset_bottom = 1152.0
+grow_vertical = 2
+scale = Vector2(1, 0.75)
+texture = ExtResource("7_l68yu")
+
+[node name="Cloud04" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Clouds"]
+modulate = Color(0.9647059, 0.83137256, 0.6627451, 0.62352943)
+self_modulate = Color(1, 1, 1, 0.61960787)
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = 160.0
+offset_right = 1850.0078
+offset_bottom = 1660.1992
+grow_vertical = 2
+scale = Vector2(0.8, 0.4)
+texture = ExtResource("7_l68yu")
+flip_h = true
+flip_v = true
+
+[node name="Cloud05" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Clouds"]
+modulate = Color(0.9882353, 0.93333334, 0.87058824, 0.83137256)
+self_modulate = Color(1, 1, 1, 0.5294118)
+offset_left = -2357.0
+offset_top = 333.0
+offset_right = -1357.0
+offset_bottom = 1000.0
+texture = ExtResource("6_dspps")
+flip_v = true
+
+[node name="Cloud06" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Clouds"]
+modulate = Color(0.9882353, 0.93333334, 0.87058824, 0.7294118)
+self_modulate = Color(1, 1, 1, 0.5294118)
+offset_left = -1397.0
+offset_top = 38.0
+offset_right = -397.0
+offset_bottom = 705.0
+texture = ExtResource("6_dspps")
+flip_v = true
+
+[node name="Cloud07" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Clouds"]
+modulate = Color(0.9647059, 0.83137256, 0.6627451, 0.59607846)
+self_modulate = Color(1, 1, 1, 0.61960787)
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -1759.0
+offset_top = -256.0
+offset_right = 491.0
+offset_bottom = 1244.0
+grow_vertical = 2
+scale = Vector2(1, 0.5)
+texture = ExtResource("7_l68yu")
+flip_h = true
+
+[node name="CloudAnimationPlayer" type="AnimationPlayer" parent="BackgroundLayer/Per_Wadjet/Clouds"]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_045nm")
+}
+speed_scale = 1.5
+
+[node name="BgAnimationPlayer" type="AnimationPlayer" parent="BackgroundLayer/Per_Wadjet"]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_pwolj")
+}
+playback_auto_capture_ease_type = 2
+speed_scale = 0.1
+
+[node name="Per_Wadjet" type="TextureRect" parent="BackgroundLayer/Per_Wadjet"]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("4_lc6xa")
+expand_mode = 2
+
+[node name="Clouds" type="Node" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet"]
+
+[node name="Cloud01" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet/Clouds"]
+modulate = Color(0.9764706, 0.88235295, 0.76862746, 0.80784315)
+self_modulate = Color(1, 1, 1, 0.2784314)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 600.0
+offset_right = 2099.5825
+offset_bottom = 1000.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_pwolj")
+
+[node name="Cloud02" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet/Clouds"]
+modulate = Color(0.9882353, 0.93333334, 0.87058824, 0.7254902)
+self_modulate = Color(1, 1, 1, 0.5294118)
+offset_right = 1000.0009
+offset_bottom = 667.0
+texture = ExtResource("6_dspps")
+
+[node name="Cloud03" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet/Clouds"]
+modulate = Color(0.9647059, 0.83137256, 0.6627451, 0.6627451)
+self_modulate = Color(1, 1, 1, 0.61960787)
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -1579.0
+offset_top = -348.0
+offset_right = 671.0
+offset_bottom = 1152.0
+grow_vertical = 2
+scale = Vector2(1, 0.75)
+texture = ExtResource("7_l68yu")
+
+[node name="Cloud04" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet/Clouds"]
+modulate = Color(0.9647059, 0.83137256, 0.6627451, 0.62352943)
+self_modulate = Color(1, 1, 1, 0.61960787)
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = 160.0
+offset_right = 1850.0078
+offset_bottom = 1660.1992
+grow_vertical = 2
+scale = Vector2(0.8, 0.4)
+texture = ExtResource("7_l68yu")
+flip_h = true
+flip_v = true
+
+[node name="Cloud05" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet/Clouds"]
+modulate = Color(0.9882353, 0.93333334, 0.87058824, 0.83137256)
+self_modulate = Color(1, 1, 1, 0.5294118)
+offset_left = -2357.0
+offset_top = 333.0
+offset_right = -1357.0
+offset_bottom = 1000.0
+texture = ExtResource("6_dspps")
+flip_v = true
+
+[node name="Cloud06" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet/Clouds"]
+modulate = Color(0.9882353, 0.93333334, 0.87058824, 0.7294118)
+self_modulate = Color(1, 1, 1, 0.5294118)
+offset_left = -1397.0
+offset_top = 38.0
+offset_right = -397.0
+offset_bottom = 705.0
+texture = ExtResource("6_dspps")
+flip_v = true
+
+[node name="Cloud07" type="TextureRect" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet/Clouds"]
+modulate = Color(0.9647059, 0.83137256, 0.6627451, 0.59607846)
+self_modulate = Color(1, 1, 1, 0.61960787)
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -1759.0
+offset_top = -256.0
+offset_right = 491.0
+offset_bottom = 1244.0
+grow_vertical = 2
+scale = Vector2(1, 0.5)
+texture = ExtResource("7_l68yu")
+flip_h = true
+
+[node name="CloudAnimationPlayer" type="AnimationPlayer" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet/Clouds"]
+libraries = {
+&"": SubResource("AnimationLibrary_045nm")
+}
+speed_scale = 1.5
+
+[node name="BgAnimationPlayer" type="AnimationPlayer" parent="BackgroundLayer/Per_Wadjet/Per_Wadjet"]
+libraries = {
+&"": SubResource("AnimationLibrary_pwolj")
+}
+playback_auto_capture_ease_type = 2
+speed_scale = 0.1
+
+[node name="MidgroundLayer" type="CanvasLayer" parent="."]
+
+[node name="Femi_hand" type="TextureRect" parent="MidgroundLayer"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -1575.0
+offset_top = -8.666626
+offset_right = 1670.0024
+offset_bottom = 2151.3335
+grow_horizontal = 0
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("8_ri17a")
+
+[node name="FemiHandAnimationPlayer" type="AnimationPlayer" parent="MidgroundLayer/Femi_hand"]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_l68yu")
+}
+
+[node name="Khepri_hand" type="TextureRect" parent="MidgroundLayer"]
+unique_name_in_owner = true
+offset_left = -668.0
+offset_top = 455.0
+offset_right = 2577.0
+offset_bottom = 2615.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_045nm")
+
+[node name="KhepriHandAnimationPlayer" type="AnimationPlayer" parent="MidgroundLayer/Khepri_hand"]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_3bhy8")
+}

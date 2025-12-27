@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="DialogicStyle" load_steps=13 format=3 uid="uid://b5tsguf4m6aln"]
+
+[ext_resource type="Resource" uid="uid://cpk43oufj7xpr" path="res://Themes/SaA_Femi_style.tres" id="1_r5iqb"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_tn5wp"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="3_1mrwo"]
+
+[sub_resource type="Resource" id="Resource_qjynb"]
+script = ExtResource("2_tn5wp")
+
+[sub_resource type="Resource" id="Resource_a0d7u"]
+script = ExtResource("2_tn5wp")
+
+[sub_resource type="Resource" id="Resource_q2vj3"]
+script = ExtResource("2_tn5wp")
+
+[sub_resource type="Resource" id="Resource_ne2or"]
+script = ExtResource("2_tn5wp")
+
+[sub_resource type="Resource" id="Resource_hb0k1"]
+script = ExtResource("2_tn5wp")
+overrides = {
+"name_label_custom_color": "Color(0.43392944, 0.47754073, 0.94140625, 1)"
+}
+
+[sub_resource type="Resource" id="Resource_ykh5b"]
+script = ExtResource("2_tn5wp")
+
+[sub_resource type="Resource" id="Resource_8r04y"]
+script = ExtResource("2_tn5wp")
+
+[sub_resource type="Resource" id="Resource_2dij3"]
+script = ExtResource("2_tn5wp")
+
+[sub_resource type="Resource" id="Resource_4sgae"]
+script = ExtResource("2_tn5wp")
+
+[resource]
+script = ExtResource("3_1mrwo")
+name = "SaA_Khepri_style"
+inherits = ExtResource("1_r5iqb")
+layer_list = Array[String](["10", "11", "12", "13", "14", "15", "16", "17"])
+layer_info = {
+"": SubResource("Resource_qjynb"),
+"10": SubResource("Resource_a0d7u"),
+"11": SubResource("Resource_q2vj3"),
+"12": SubResource("Resource_ne2or"),
+"13": SubResource("Resource_hb0k1"),
+"14": SubResource("Resource_ykh5b"),
+"15": SubResource("Resource_8r04y"),
+"16": SubResource("Resource_2dij3"),
+"17": SubResource("Resource_4sgae")
+}
+metadata/_latest_layer = "13"

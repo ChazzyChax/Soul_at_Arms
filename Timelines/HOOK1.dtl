@@ -1,0 +1,4 @@
+[background arg="res://Assets/Art/Final/Backgrounds/Temple-of-anubis-ext-color.png" fade="0.5"]
+[wait time="3.0" skippable="true"]
+join Narrator center
+Narrator: The story will continue into the next scene (TODO).

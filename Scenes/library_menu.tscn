@@ -1,0 +1,91 @@
+[gd_scene load_steps=7 format=3 uid="uid://bqjr7x6wyt5qa"]
+
+[ext_resource type="Script" uid="uid://dikf4ia5rhpa7" path="res://Script/_main_menu/library_menu.gd" id="1_mg5hw"]
+[ext_resource type="Theme" uid="uid://bl3ccdycaxomw" path="res://Themes/main_theme.tres" id="2_80isb"]
+[ext_resource type="AudioStream" uid="uid://bq078inpet1xd" path="res://Assets/Sound/SFX/747323__eggshellprodutions__paper-sounds (1).mp3" id="2_ucqdm"]
+[ext_resource type="Texture2D" uid="uid://bdbvkes4ktqee" path="res://Assets/Art/Final/Backgrounds/Temple-of-anubis-ext-color.png" id="3_80isb"]
+[ext_resource type="Theme" uid="uid://dxjboy317xtn3" path="res://Themes/menu_banner.tres" id="4_ucqdm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ugpi"]
+bg_color = Color(0, 0, 0, 0.63529414)
+
+[node name="LibraryMenu" type="Node2D"]
+script = ExtResource("1_mg5hw")
+button_click_sfx = ExtResource("2_ucqdm")
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("3_80isb")
+
+[node name="DimmerPanel" type="Panel" parent="Background"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1ugpi")
+
+[node name="TitleBanner" type="Panel" parent="Background/DimmerPanel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -500.0
+offset_top = 200.0
+offset_right = 500.0
+offset_bottom = 400.0
+grow_horizontal = 2
+theme = ExtResource("4_ucqdm")
+
+[node name="LibraryLabel" type="Label" parent="Background/DimmerPanel/TitleBanner"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -184.0
+offset_top = -34.0
+offset_right = 184.0
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("4_ucqdm")
+text = "LIBRARY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+custom_minimum_size = Vector2(120, 80)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 874.0
+offset_top = 738.0
+offset_right = 1046.0
+offset_bottom = 842.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="btn_click_player" type="AudioStreamPlayer" parent="CenterContainer"]
+unique_name_in_owner = true
+stream = ExtResource("2_ucqdm")
+
+[node name="BackButton" type="Button" parent="CenterContainer"]
+custom_minimum_size = Vector2(120, 80)
+layout_mode = 2
+theme = ExtResource("2_80isb")
+text = "BACK"
+
+[connection signal="pressed" from="CenterContainer/BackButton" to="." method="_on_back_button_pressed"]

@@ -1,0 +1,64 @@
+[gd_resource type="Resource" script_class="DialogicStyle" load_steps=13 format=3 uid="uid://cpk43oufj7xpr"]
+
+[ext_resource type="Resource" uid="uid://dlot5l2ayxprl" path="res://Themes/SaA_default_style.tres" id="1_xoptq"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_gvgsd"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="3_mcdj7"]
+
+[sub_resource type="Resource" id="Resource_mi4al"]
+script = ExtResource("2_gvgsd")
+
+[sub_resource type="Resource" id="Resource_ctqvu"]
+script = ExtResource("2_gvgsd")
+
+[sub_resource type="Resource" id="Resource_n1hrg"]
+script = ExtResource("2_gvgsd")
+
+[sub_resource type="Resource" id="Resource_ijwgv"]
+script = ExtResource("2_gvgsd")
+
+[sub_resource type="Resource" id="Resource_d1siu"]
+script = ExtResource("2_gvgsd")
+overrides = {
+"box_color_custom": "Color(0.9764706, 0.91764706, 0.8509804, 0.972549)",
+"box_color_use_global": "false",
+"box_panel": "\"res://Themes/VisualNovelTextbox/SaA_character_textbox.tres\"",
+"box_size": "Vector2(950, 300)",
+"name_label_box_modulate": "Color(1, 1, 1, 1)",
+"name_label_box_offset": "Vector2(75, 5)",
+"name_label_box_panel": "\"res://Themes/VisualNovelTextbox/SaA_character_name_panel.tres\"",
+"name_label_custom_color": "Color(0.0078125, 0.0078125, 0.0078125, 1)",
+"name_label_custom_font_size": "32.0",
+"name_label_use_character_color": "false",
+"name_label_use_global_color": "false",
+"name_label_use_global_font_size": "false"
+}
+
+[sub_resource type="Resource" id="Resource_753fx"]
+script = ExtResource("2_gvgsd")
+
+[sub_resource type="Resource" id="Resource_kanrh"]
+script = ExtResource("2_gvgsd")
+
+[sub_resource type="Resource" id="Resource_num8g"]
+script = ExtResource("2_gvgsd")
+
+[sub_resource type="Resource" id="Resource_15ycm"]
+script = ExtResource("2_gvgsd")
+
+[resource]
+script = ExtResource("3_mcdj7")
+name = "SaA_Femi_style"
+inherits = ExtResource("1_xoptq")
+layer_list = Array[String](["10", "11", "12", "13", "14", "15", "16", "17"])
+layer_info = {
+"": SubResource("Resource_mi4al"),
+"10": SubResource("Resource_ctqvu"),
+"11": SubResource("Resource_n1hrg"),
+"12": SubResource("Resource_ijwgv"),
+"13": SubResource("Resource_d1siu"),
+"14": SubResource("Resource_753fx"),
+"15": SubResource("Resource_kanrh"),
+"16": SubResource("Resource_num8g"),
+"17": SubResource("Resource_15ycm")
+}
+metadata/_latest_layer = "13"

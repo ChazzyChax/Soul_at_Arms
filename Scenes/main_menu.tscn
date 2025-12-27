@@ -1,0 +1,103 @@
+[gd_scene load_steps=7 format=3 uid="uid://co4km08wdqu20"]
+
+[ext_resource type="Texture2D" uid="uid://bdbvkes4ktqee" path="res://Assets/Art/Final/Backgrounds/Temple-of-anubis-ext-color.png" id="1_1ehe0"]
+[ext_resource type="Script" uid="uid://dnk00p5tcus5n" path="res://Script/_main_menu/main_menu.gd" id="1_cp0ys"]
+[ext_resource type="Theme" uid="uid://bl3ccdycaxomw" path="res://Themes/main_theme.tres" id="2_opfnp"]
+[ext_resource type="AudioStream" uid="uid://ddmejyfi63jhv" path="res://Assets/Sound/Music/353544__maxmakessounds__egyptian_theme (1).wav" id="2_yhxw7"]
+[ext_resource type="AudioStream" uid="uid://bq078inpet1xd" path="res://Assets/Sound/SFX/747323__eggshellprodutions__paper-sounds (1).mp3" id="3_n45e2"]
+[ext_resource type="Theme" uid="uid://dxjboy317xtn3" path="res://Themes/menu_banner.tres" id="5_opfnp"]
+
+[node name="MainMenu" type="Node2D"]
+script = ExtResource("1_cp0ys")
+music = ExtResource("2_yhxw7")
+button_click_sfx = ExtResource("3_n45e2")
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_1ehe0")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel" type="Panel" parent="Background"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -560.0
+offset_top = 70.0
+offset_right = 440.0
+offset_bottom = 270.0
+grow_horizontal = 2
+theme = ExtResource("5_opfnp")
+
+[node name="Label" type="Label" parent="Background/Panel"]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -100.0
+offset_bottom = 101.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("5_opfnp")
+text = "SOUL AT ARMS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1500.0
+offset_top = 200.0
+offset_right = 1761.0
+offset_bottom = 841.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 75
+
+[node name="btn_click_player" type="AudioStreamPlayer" parent="VBoxContainer"]
+unique_name_in_owner = true
+stream = ExtResource("3_n45e2")
+
+[node name="StartButton" type="Button" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_opfnp")
+text = "START"
+icon_alignment = 1
+
+[node name="OptionsButton" type="Button" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_opfnp")
+text = "OPTIONS"
+icon_alignment = 1
+
+[node name="LibraryButton" type="Button" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_opfnp")
+text = "LIBRARY"
+icon_alignment = 1
+
+[node name="QuitButton" type="Button" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_opfnp")
+text = "QUIT"
+icon_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/OptionsButton" to="." method="_on_options_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/LibraryButton" to="." method="_on_library_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

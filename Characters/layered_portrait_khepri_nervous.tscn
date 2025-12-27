@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://b28jm8qn370b"]
+
+[ext_resource type="Script" uid="uid://cfwf5d8exox4f" path="res://addons/dialogic/Modules/LayeredPortrait/custom_layered_portrait.gd" id="1_p1heu"]
+[ext_resource type="Texture2D" uid="uid://cl6gnij4e8b5e" path="res://Assets/Art/Final/Foregrounds/Character/Khepri/Khepri_Worried_shadow.png" id="2_6xmsh"]
+[ext_resource type="Texture2D" uid="uid://bm7u436c4o2s2" path="res://Assets/Art/Final/Foregrounds/Character/Khepri/Khepri_Worried.png" id="3_u1ajw"]
+
+[node name="Khepri_Nervous" type="CanvasGroup"]
+script = ExtResource("1_p1heu")
+
+[node name="Shadow" type="Node2D" parent="."]
+
+[node name="White" type="Sprite2D" parent="Shadow"]
+modulate = Color(0.99607843, 0.9843137, 0.9411765, 1)
+texture = ExtResource("2_6xmsh")
+centered = false
+
+[node name="Brown" type="Sprite2D" parent="Shadow"]
+modulate = Color(0.3019608, 0.23529412, 0.08627451, 1)
+texture = ExtResource("2_6xmsh")
+
+[node name="Blue" type="Sprite2D" parent="Shadow"]
+modulate = Color(0, 0.2, 0.6, 1)
+texture = ExtResource("2_6xmsh")
+
+[node name="Gold" type="Sprite2D" parent="Shadow"]
+modulate = Color(0.99607843, 0.8, 0.2, 1)
+texture = ExtResource("2_6xmsh")
+
+[node name="Silver" type="Sprite2D" parent="Shadow"]
+modulate = Color(0.7529412, 0.7529412, 0.7529412, 1)
+texture = ExtResource("2_6xmsh")
+
+[node name="Khepri" type="Sprite2D" parent="."]
+texture = ExtResource("3_u1ajw")
+centered = false

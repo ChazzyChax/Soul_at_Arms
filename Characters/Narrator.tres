@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="DialogicStyle" load_steps=13 format=3 uid="uid://cqdldxcb8olvh"]
+
+[ext_resource type="Resource" uid="uid://dlot5l2ayxprl" path="res://Themes/SaA_default_style.tres" id="1_pagap"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_7jf04"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="3_ucayb"]
+
+[sub_resource type="Resource" id="Resource_t1jyd"]
+script = ExtResource("2_7jf04")
+
+[sub_resource type="Resource" id="Resource_8kmln"]
+script = ExtResource("2_7jf04")
+
+[sub_resource type="Resource" id="Resource_q6vx3"]
+script = ExtResource("2_7jf04")
+
+[sub_resource type="Resource" id="Resource_2ecq0"]
+script = ExtResource("2_7jf04")
+
+[sub_resource type="Resource" id="Resource_yb4xc"]
+script = ExtResource("2_7jf04")
+
+[sub_resource type="Resource" id="Resource_mydkb"]
+script = ExtResource("2_7jf04")
+
+[sub_resource type="Resource" id="Resource_jdsxy"]
+script = ExtResource("2_7jf04")
+
+[sub_resource type="Resource" id="Resource_hqns8"]
+script = ExtResource("2_7jf04")
+
+[sub_resource type="Resource" id="Resource_fdwut"]
+script = ExtResource("2_7jf04")
+
+[resource]
+script = ExtResource("3_ucayb")
+name = "Narrator"
+inherits = ExtResource("1_pagap")
+layer_list = Array[String](["10", "11", "12", "13", "14", "15", "16", "17"])
+layer_info = {
+"": SubResource("Resource_t1jyd"),
+"10": SubResource("Resource_8kmln"),
+"11": SubResource("Resource_q6vx3"),
+"12": SubResource("Resource_2ecq0"),
+"13": SubResource("Resource_yb4xc"),
+"14": SubResource("Resource_mydkb"),
+"15": SubResource("Resource_jdsxy"),
+"16": SubResource("Resource_hqns8"),
+"17": SubResource("Resource_fdwut")
+}
+metadata/_latest_layer = ""

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="StoryBeat" load_steps=3 format=3 uid="uid://cvapficpfbxvr"]
+
+[ext_resource type="Script" uid="uid://dfdlj7774oc5w" path="res://Script/_story_beats/story_beat.gd" id="1_5tnuq"]
+[ext_resource type="Resource" uid="uid://drhstemamhh8b" path="res://Timelines/INTRO1.dtl" id="2_7csvr"]
+
+[resource]
+script = ExtResource("1_5tnuq")
+timeline = ExtResource("2_7csvr")
+metadata/_custom_type_script = "uid://dfdlj7774oc5w"

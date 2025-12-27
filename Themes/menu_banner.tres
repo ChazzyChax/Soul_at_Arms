@@ -1,0 +1,76 @@
+[gd_resource type="Theme" load_steps=7 format=3 uid="uid://dxjboy317xtn3"]
+
+[ext_resource type="FontFile" uid="uid://cmthr3vq2t77u" path="res://Assets/Fonts/ancienthellenic-webfont.ttf" id="1_7s5l6"]
+[ext_resource type="Texture2D" uid="uid://fl00kviar0dk" path="res://Assets/Art/Final/UI/slider_grabber.png" id="1_dmu6k"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7s5l6"]
+bg_color = Color(0.8, 0.6, 0.2, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.08627451, 0.08627451, 0.08627451, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_top = 20.0
+expand_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ej8ud"]
+bg_color = Color(0.8, 0.6, 0.2, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.08627451, 0.08627451, 0.08627451, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_top = 20.0
+expand_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4e54s"]
+bg_color = Color(0, 0.2, 0.4, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.08627451, 0.08627451, 0.08627451, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_top = 20.0
+expand_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dmu6k"]
+bg_color = Color(0, 0, 0, 0.47058824)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.8, 0.6, 0.2, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+shadow_color = Color(0, 0, 0, 0.7490196)
+shadow_offset = Vector2(5, 5)
+
+[resource]
+default_font = ExtResource("1_7s5l6")
+default_font_size = 120
+HSlider/constants/center_grabber = 0
+HSlider/icons/grabber = ExtResource("1_dmu6k")
+HSlider/icons/grabber_highlight = ExtResource("1_dmu6k")
+HSlider/styles/grabber_area = SubResource("StyleBoxFlat_7s5l6")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxFlat_ej8ud")
+HSlider/styles/slider = SubResource("StyleBoxFlat_4e54s")
+Label/colors/font_color = Color(0.8, 0.6, 0.2, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0, 0.8352941)
+Label/constants/shadow_offset_x = 5
+Label/constants/shadow_offset_y = 5
+Label/fonts/font = ExtResource("1_7s5l6")
+Panel/styles/panel = SubResource("StyleBoxFlat_dmu6k")
